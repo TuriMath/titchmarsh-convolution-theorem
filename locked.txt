@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+45cc6c62da8b372ffa36df53eec4aadd09586405b6691add5589a76d6ee14ff0  Theorems/TitchmarshConvolution/A.lean
+e7e379a0bdbc3bf476d0341c4bf89d99d76e96c6090ce6d71e90299f9e9b8ae4  Theorems/TitchmarshConvolution/B.lean
+1e673be0ec829e404da1bcba3e4732087d60c4c7023c68af7cb83dd2ed72a1fe  Theorems/TitchmarshConvolution/Equiv.lean
