@@ -7,3 +7,5 @@ import Theorems.TitchmarshConvolution.Lemmas.Laplace4
 import Theorems.TitchmarshConvolution.Lemmas.Decay
 import Theorems.TitchmarshConvolution.Lemmas.Product
 import Theorems.TitchmarshConvolution.Lemmas.Herglotz
+import Theorems.TitchmarshConvolution.Lemmas.PoissonJensen
+import Theorems.TitchmarshConvolution.Lemmas.LeastMajorant
