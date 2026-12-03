@@ -1,0 +1,24 @@
+{
+  "slug": "TitchmarshConvolution",
+  "issue": "TuriMath/titchmarsh-convolution-theorem#1",
+  "tier": 3,
+  "source": "E. C. Titchmarsh, Proc. London Math. Soc. (2) 25 (1926) 283-302; Wikipedia, Titchmarsh convolution theorem; proof route after T. Ransford (Laplace transforms, least harmonic majorant)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": [
+    "intervalIntegral.integral_of_le",
+    "integral_Ioc_eq_integral_Ioo",
+    "Complex.exp_add",
+    "Complex.norm_exp",
+    "Real.exp_le_one_iff",
+    "Differentiable.apply_eq_apply_of_bounded (Liouville)",
+    "Real.sSup (csSup_le, le_csSup)",
+    "MeasureTheory.ae_restrict_iff'",
+    "Mathlib Fourier uniqueness for integrable functions"
+  ],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "No Lean formalization found before starting (search on issue #1). Route: truncated Laplace transforms (Lemmas/Laplace4, Product, Decay, FourierUniq), then a Poisson-Jensen identity, least harmonic majorant of log|H|, Herglotz representation, boundary mass and exponential-type bounds (Lemmas/PoissonJensen, LeastMajorant, Herglotz, BoundaryMass, ExpType), assembled in Lemmas/Core.exists_core, whose conclusion is exactly statement A; Proof.lean only applies it. The original plan via Jensen's formula (#5) and the reduction lemma (#3) was replaced: Lemma 1 as scoped is false (L1*L1 need not be continuous) and the core went through the Ransford route (#10, #12-#16). About 2300 lines in Lemmas/. Statement A reached its final form on the first proof attempt of the assembly; the hard part was the core, not the assembly."
+}
